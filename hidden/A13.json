@@ -1,0 +1,70 @@
+{
+  "tests": [
+    {
+      "input": {
+        "events": [
+          {
+            "id": "a",
+            "ts": 10,
+            "status": "ok"
+          },
+          {
+            "id": "a",
+            "ts": 3,
+            "status": "failed"
+          },
+          {
+            "id": "b",
+            "ts": 4,
+            "status": "failed"
+          }
+        ]
+      },
+      "expected": {
+        "counts": {
+          "ok": 1,
+          "failed": 1
+        },
+        "failed": [
+          "b"
+        ]
+      }
+    },
+    {
+      "input": {
+        "events": [
+          {
+            "id": "a",
+            "ts": 2,
+            "status": "ok"
+          },
+          {
+            "id": "a",
+            "ts": 2,
+            "status": "failed"
+          }
+        ]
+      },
+      "expected": {
+        "counts": {
+          "failed": 1
+        },
+        "failed": [
+          "a"
+        ]
+      }
+    },
+    {
+      "input": {
+        "events": []
+      },
+      "expected": {
+        "counts": {},
+        "failed": []
+      }
+    }
+  ],
+  "extra": {
+    "minimum_public_tests": 2
+  }
+}

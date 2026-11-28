@@ -1,0 +1,42 @@
+{
+  "tests": [
+    {
+      "input": {
+        "lines": [
+          " # comment",
+          "a: 1",
+          "a:2",
+          "url:abc:def",
+          "broken"
+        ]
+      },
+      "expected": {
+        "a": "2",
+        "url": "abc:def"
+      }
+    },
+    {
+      "input": {
+        "lines": [
+          "x : z",
+          "",
+          "#no",
+          "y:q"
+        ]
+      },
+      "expected": {
+        "x": "z",
+        "y": "q"
+      }
+    },
+    {
+      "input": {
+        "lines": []
+      },
+      "expected": {}
+    }
+  ],
+  "extra": {
+    "minimum_public_tests": 2
+  }
+}

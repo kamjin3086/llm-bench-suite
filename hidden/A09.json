@@ -1,0 +1,64 @@
+{
+  "tests": [
+    {
+      "input": {
+        "events": [
+          {
+            "id": "a",
+            "ok": true
+          },
+          {
+            "id": "a",
+            "ok": false
+          },
+          {
+            "id": "b",
+            "ok": false
+          }
+        ]
+      },
+      "expected": {
+        "successful": [
+          "a"
+        ],
+        "failed": [
+          "b"
+        ]
+      }
+    },
+    {
+      "input": {
+        "events": [
+          {
+            "id": "x",
+            "ok": false
+          },
+          {
+            "id": "x",
+            "ok": true
+          }
+        ]
+      },
+      "expected": {
+        "successful": [
+          "x"
+        ],
+        "failed": []
+      }
+    },
+    {
+      "input": {
+        "events": []
+      },
+      "expected": {
+        "successful": [],
+        "failed": []
+      }
+    }
+  ],
+  "extra": {
+    "required_files": [
+      "NOTES.md"
+    ]
+  }
+}

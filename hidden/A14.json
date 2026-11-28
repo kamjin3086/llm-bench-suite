@@ -1,0 +1,74 @@
+{
+  "tests": [
+    {
+      "input": {
+        "threshold": 100,
+        "probes": [
+          {
+            "id": "db",
+            "critical": true,
+            "up": false,
+            "latency_ms": 0
+          }
+        ]
+      },
+      "expected": {
+        "status": "failed",
+        "failing": [
+          "db"
+        ]
+      }
+    },
+    {
+      "input": {
+        "threshold": 100,
+        "probes": [
+          {
+            "id": "cdn",
+            "critical": false,
+            "up": false,
+            "latency_ms": 0
+          }
+        ]
+      },
+      "expected": {
+        "status": "degraded",
+        "failing": [
+          "cdn"
+        ]
+      }
+    },
+    {
+      "input": {
+        "threshold": 100,
+        "probes": [
+          {
+            "id": "api",
+            "critical": true,
+            "up": true,
+            "latency_ms": 100
+          }
+        ]
+      },
+      "expected": {
+        "status": "degraded",
+        "failing": []
+      }
+    },
+    {
+      "input": {
+        "threshold": 100,
+        "probes": []
+      },
+      "expected": {
+        "status": "healthy",
+        "failing": []
+      }
+    }
+  ],
+  "extra": {
+    "required_files": [
+      "NOTES.md"
+    ]
+  }
+}

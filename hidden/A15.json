@@ -1,0 +1,53 @@
+{
+  "tests": [
+    {
+      "input": {
+        "events": [
+          {
+            "id": "a",
+            "value": 0
+          },
+          {
+            "id": "a",
+            "value": 1
+          },
+          {
+            "id": "b",
+            "value": false
+          }
+        ]
+      },
+      "expected": [
+        0,
+        false
+      ]
+    },
+    {
+      "input": {
+        "events": [
+          {
+            "id": "a",
+            "value": null
+          },
+          {
+            "id": "b",
+            "value": ""
+          }
+        ]
+      },
+      "expected": [
+        null,
+        ""
+      ]
+    },
+    {
+      "input": {
+        "events": []
+      },
+      "expected": []
+    }
+  ],
+  "extra": {
+    "minimum_public_tests": 2
+  }
+}

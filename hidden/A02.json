@@ -1,0 +1,39 @@
+{
+  "tests": [
+    {
+      "input": {
+        "now": 10,
+        "entries": {
+          "a": {
+            "expires_at": 10,
+            "value": 8
+          }
+        },
+        "key": "a"
+      },
+      "expected": null
+    },
+    {
+      "input": {
+        "now": 9,
+        "entries": {
+          "a": {
+            "expires_at": 10,
+            "value": 8
+          }
+        },
+        "key": "a"
+      },
+      "expected": 8
+    },
+    {
+      "input": {
+        "now": 9,
+        "entries": {},
+        "key": "a"
+      },
+      "expected": null
+    }
+  ],
+  "extra": {}
+}

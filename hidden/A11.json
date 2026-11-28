@@ -1,0 +1,46 @@
+{
+  "tests": [
+    {
+      "input": {
+        "rows": [
+          "id,amount,status",
+          "a,3,ok",
+          "b,-1,ok",
+          "c,7,fail"
+        ]
+      },
+      "expected": {
+        "ok": 2,
+        "fail": 7
+      }
+    },
+    {
+      "input": {
+        "rows": [
+          "id,amount,status",
+          "\"a,b\",5,ok",
+          "c,NaN,ok",
+          "d,0,fail"
+        ]
+      },
+      "expected": {
+        "ok": 5,
+        "fail": 0
+      }
+    },
+    {
+      "input": {
+        "rows": [
+          "id,amount,status",
+          "a,2,\"ready,fast\""
+        ]
+      },
+      "expected": {
+        "ready,fast": 2
+      }
+    }
+  ],
+  "extra": {
+    "minimum_public_tests": 2
+  }
+}

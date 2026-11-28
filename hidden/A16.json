@@ -1,0 +1,50 @@
+{
+  "tests": [
+    {
+      "input": {
+        "records": [
+          {
+            "name": "  Alpha "
+          },
+          {
+            "name": "alpha"
+          },
+          {
+            "name": "BETA"
+          }
+        ]
+      },
+      "expected": [
+        "alpha",
+        "beta"
+      ]
+    },
+    {
+      "input": {
+        "records": [
+          {
+            "name": " "
+          },
+          {
+            "name": " x "
+          },
+          {
+            "name": "X"
+          }
+        ]
+      },
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "input": {
+        "records": []
+      },
+      "expected": []
+    }
+  ],
+  "extra": {
+    "minimum_public_tests": 2
+  }
+}

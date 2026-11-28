@@ -1,0 +1,70 @@
+{
+  "tests": [
+    {
+      "input": {
+        "operations": [
+          {
+            "op": "set",
+            "key": "a",
+            "value": null
+          },
+          {
+            "op": "get",
+            "key": "a"
+          },
+          {
+            "op": "get",
+            "key": "b"
+          }
+        ]
+      },
+      "expected": {
+        "hits": 1,
+        "outputs": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "input": {
+        "operations": [
+          {
+            "op": "set",
+            "key": "z",
+            "value": 0
+          },
+          {
+            "op": "get",
+            "key": "z"
+          }
+        ]
+      },
+      "expected": {
+        "hits": 1,
+        "outputs": [
+          0
+        ]
+      }
+    },
+    {
+      "input": {
+        "operations": [
+          {
+            "op": "get",
+            "key": "x"
+          }
+        ]
+      },
+      "expected": {
+        "hits": 0,
+        "outputs": [
+          null
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "minimum_public_tests": 2
+  }
+}

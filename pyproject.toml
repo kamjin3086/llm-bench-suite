@@ -1,0 +1,22 @@
+[project]
+name = "llm-bench-suite"
+version = "1.0.0"
+description = "Local LLM quality suite: 70 graded tasks, 16 agent tasks, Pi cloud judge, web dashboard"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE.DATA.md"]
+authors = [{ name = "Kamjin" }]
+keywords = ["llm", "benchmark", "evaluation", "openai-compatible", "agent"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Testing",
+    "Operating System :: POSIX :: Linux",
+]
+
+# The runtime is Python standard library only: no install step, no dependencies.
+# The optional tool-eval-bench bridge installs that third-party tool separately
+# (see TOOL_EVAL_INTEGRATION.md). Tests run with the stdlib test runner:
+#   python3 -m unittest discover -s tests
+
+[project.urls]
+Homepage = "https://github.com/kamjin3086/llm-bench-suite"

@@ -1,0 +1,18 @@
+# local configuration (copy config.example.json to config.json)
+config.json
+
+# runs are local artefacts; publish reviewed snapshots into benchmark-history/
+results/*
+!results/.gitkeep
+web/logs/
+
+# optional third-party tool-eval-bench install
+.tools/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# regeneration bookkeeping from the author's private working copy
+.public-manifest.json

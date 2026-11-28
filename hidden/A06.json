@@ -1,0 +1,53 @@
+{
+  "tests": [
+    {
+      "input": {
+        "defaults": {
+          "debug": true,
+          "port": 3
+        },
+        "env": {
+          "debug": false
+        },
+        "flags": {
+          "port": 0
+        }
+      },
+      "expected": {
+        "debug": false,
+        "port": 0
+      }
+    },
+    {
+      "input": {
+        "defaults": {
+          "name": "a"
+        },
+        "env": {
+          "name": ""
+        },
+        "flags": {
+          "name": null
+        }
+      },
+      "expected": {
+        "name": ""
+      }
+    },
+    {
+      "input": {
+        "defaults": {
+          "a": 1
+        },
+        "env": {},
+        "flags": {
+          "a": 2
+        }
+      },
+      "expected": {
+        "a": 2
+      }
+    }
+  ],
+  "extra": {}
+}

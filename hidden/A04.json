@@ -1,0 +1,59 @@
+{
+  "tests": [
+    {
+      "input": {
+        "root": "r",
+        "nodes": [
+          {
+            "id": "b",
+            "parent": "r"
+          },
+          {
+            "id": "a",
+            "parent": "r"
+          },
+          {
+            "id": "c",
+            "parent": "b"
+          }
+        ]
+      },
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "input": {
+        "root": "q",
+        "nodes": [
+          {
+            "id": "q",
+            "parent": "q"
+          },
+          {
+            "id": "a",
+            "parent": "q"
+          }
+        ]
+      },
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "input": {
+        "root": "x",
+        "nodes": [
+          {
+            "id": "a",
+            "parent": "z"
+          }
+        ]
+      },
+      "expected": []
+    }
+  ],
+  "extra": {}
+}

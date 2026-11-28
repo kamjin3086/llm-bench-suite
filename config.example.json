@@ -1,0 +1,33 @@
+{
+  "model": {
+    "base_url": "http://127.0.0.1:8731/v1",
+    "id": "auto",
+    "api_key": "none",
+    "label": "My Local Model"
+  },
+  "generation": {
+    "temperature": 0,
+    "seed": 42,
+    "reasoning_effort": "medium",
+    "max_completion_tokens": 8192,
+    "timeout_seconds": 300,
+    "sampling_policy": "client"
+  },
+  "agent": {
+    "enabled": true,
+    "provider": "llm-bench-local",
+    "thinking": "medium",
+    "context_window": 65536,
+    "max_tokens": 8192,
+    "timeout_seconds": 600
+  },
+  "judge": {
+    "enabled": false,
+    "provider": "",
+    "model": "",
+    "thinking": "medium",
+    "timeout_seconds": 180,
+    "max_batch_chars": 11000,
+    "max_cases_per_batch": 4
+  }
+}

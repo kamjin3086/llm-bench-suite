@@ -1,0 +1,48 @@
+{
+  "tests": [
+    {
+      "input": {
+        "balance": 2,
+        "events": [
+          {
+            "event_id": "x",
+            "action": "debit",
+            "amount": 3
+          },
+          {
+            "event_id": "x",
+            "action": "credit",
+            "amount": 50
+          }
+        ]
+      },
+      "expected": 2
+    },
+    {
+      "input": {
+        "balance": 0,
+        "events": [
+          {
+            "event_id": "a",
+            "action": "credit",
+            "amount": 5
+          },
+          {
+            "event_id": "b",
+            "action": "debit",
+            "amount": 3
+          }
+        ]
+      },
+      "expected": 2
+    },
+    {
+      "input": {
+        "balance": 2,
+        "events": []
+      },
+      "expected": 2
+    }
+  ],
+  "extra": {}
+}

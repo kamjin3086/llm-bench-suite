@@ -1,0 +1,10 @@
+FROM docker.io/library/node:24-bookworm-slim
+ARG PI_VERSION=1.5.2
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends bash ca-certificates git python3 socat \
+    && rm -rf /var/lib/apt/lists/* \
+    && npm install --global "@earendil-works/pi-coding-agent@${PI_VERSION}" \
+    && npm cache clean --force
+COPY entrypoint.sh /usr/local/bin/quality-entrypoint
+WORKDIR /bench
+ENTRYPOINT ["/bin/bash", "/usr/local/bin/quality-entrypoint"]

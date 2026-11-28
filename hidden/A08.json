@@ -1,0 +1,44 @@
+{
+  "tests": [
+    {
+      "input": {
+        "numbers": [
+          1,
+          true,
+          -2,
+          5
+        ]
+      },
+      "expected": {
+        "total": 6,
+        "rejected": 2
+      }
+    },
+    {
+      "input": {
+        "numbers": [
+          0,
+          2.0,
+          "3",
+          false
+        ]
+      },
+      "expected": {
+        "total": 0,
+        "rejected": 3
+      }
+    },
+    {
+      "input": {
+        "numbers": []
+      },
+      "expected": {
+        "total": 0,
+        "rejected": 0
+      }
+    }
+  ],
+  "extra": {
+    "minimum_public_tests": 2
+  }
+}

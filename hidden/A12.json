@@ -1,0 +1,51 @@
+{
+  "tests": [
+    {
+      "input": {
+        "defaults": {
+          "enabled": false,
+          "workers": 2
+        },
+        "config": {
+          "enabled": "true"
+        },
+        "cli": {}
+      },
+      "expected": {
+        "enabled": true,
+        "workers": 2
+      }
+    },
+    {
+      "input": {
+        "defaults": {
+          "enabled": true
+        },
+        "config": {},
+        "cli": {
+          "enabled": "FALSE",
+          "workers": 0
+        }
+      },
+      "expected": {
+        "enabled": false,
+        "workers": 0
+      }
+    },
+    {
+      "input": {
+        "defaults": {},
+        "config": {
+          "mode": "safe"
+        },
+        "cli": {}
+      },
+      "expected": {
+        "mode": "safe"
+      }
+    }
+  ],
+  "extra": {
+    "minimum_public_tests": 2
+  }
+}
