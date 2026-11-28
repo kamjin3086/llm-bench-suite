@@ -1,5 +1,7 @@
 # LLM Bench · Quality Suite v1.0
 
+![tests](https://github.com/kamjin3086/llm-bench-suite/actions/workflows/ci.yml/badge.svg?branch=main)
+
 一个可本地运行的轻量 LLM 质量评测工具。**不是空壳**：包含 70 道有明确评分方式的测试用例、16 个可操作的独立 Agent 代码任务、自动隐藏行为测试、云端 Pi 裁判、Web 配置台、静态 HTML 报告。全部 Python 标准库实现，无需 pip 安装依赖。
 
 **本仓库只发布评测集、评分器与 Web 评测台，不附带任何跑分结果。**
